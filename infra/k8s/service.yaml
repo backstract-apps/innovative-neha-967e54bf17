@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: innovative-neha-967e54bf17-srv
+spec:
+  selector:
+    app: innovative-neha-967e54bf17
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
